@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\magshimim\\principals\\debugworkshop\\shapes\\triangle.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\magshimim\\principals\\debugworkshop\\shapes\\shape.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

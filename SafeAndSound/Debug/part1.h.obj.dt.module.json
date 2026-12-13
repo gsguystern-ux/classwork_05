@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Debug\\part1.obj",
+            "outputs": [
+                "Debug\\part1.h.obj.dt.module.json",
+                "Debug\\part1.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
